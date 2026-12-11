@@ -1,5 +1,7 @@
 # Padronização de fichas de custo (CMV) para base de 1 grama
 
+[![testes](https://github.com/caioalmeida29/cmv-base-1g/actions/workflows/testes.yml/badge.svg)](https://github.com/caioalmeida29/cmv-base-1g/actions/workflows/testes.yml)
+
 Automação que padroniza as fichas técnicas de custo de um cardápio para uma
 base única de 1 grama, sem alterar o custo de nenhum prato, e que separa
 sozinha o que pode ser convertido com segurança do que precisa de revisão
